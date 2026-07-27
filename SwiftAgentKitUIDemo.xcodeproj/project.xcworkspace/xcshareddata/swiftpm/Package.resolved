@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ayman3000/LLMProviderKit.git",
       "state" : {
-        "revision" : "44a0bb9840a2d135fd1ffbf5a6308a4e6cc2e772",
-        "version" : "0.1.0-alpha.6"
+        "revision" : "e1702e91381ec6cac53dc4a6be1d7bb9d52fa015",
+        "version" : "0.1.0-alpha.7"
       }
     },
     {
@@ -87,8 +87,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ayman3000/SwiftAgentKit.git",
       "state" : {
-        "revision" : "7383d0e2be4dbe38b12534761a1062530048fdad",
-        "version" : "0.3.0-alpha.10"
+        "revision" : "61ea3e66dc9dfa204ac3c4684a4e6defc1013955",
+        "version" : "0.3.0-alpha.18"
       }
     },
     {
