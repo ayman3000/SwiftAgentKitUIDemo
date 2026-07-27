@@ -87,8 +87,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ayman3000/SwiftAgentKit.git",
       "state" : {
-        "revision" : "47fd40121bc247d822f3eab1686cf21a9d211c45",
-        "version" : "0.3.0-alpha.8"
+        "revision" : "36d4c90922355b28dfcf99c2e7ae1725d8f1fb2e",
+        "version" : "0.3.0-alpha.9"
       }
     },
     {
@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ayman3000/SwiftAgentKitUI.git",
       "state" : {
-        "revision" : "b04315dc7d338dbb25d25ead37d8bd1aca99dfec",
-        "version" : "0.3.0-alpha.3"
+        "revision" : "90367fb0862722929cd1af733839391cdce00711",
+        "version" : "0.3.0-alpha.4"
       }
     }
   ],
